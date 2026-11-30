@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chief of Staff Starter Pack: 11 draft-only bots that run your day</title>
+<meta name="description" content="A Chief of Staff bot plus 10 helper bots that run your day, week, and month. They draft and brief. You decide and send. $99 one-time.">
+<meta property="og:title" content="Chief of Staff Starter Pack">
+<meta property="og:description" content="A Chief of Staff bot plus 10 helper bots. They draft and brief. You decide and send. $99 one-time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213d'/%3E%3Cpath d='M18 33l9 9 19-20' stroke='%23fca311' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#14213d;--text:#1f2937;--muted:#5b6472;--line:#e5e7eb;--bg:#fbfaf7;--card:#fff;--accent:#fca311;--accent-ink:#7a4a00;--soft:#f3f1ea;--radius:14px;--max:1080px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand svg{width:28px;height:28px}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:22px}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:10px;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 1px 0 rgba(0,0,0,.05),0 6px 18px rgba(20,33,61,.18)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(20,33,61,.24)}
+.btn .arrow{transition:transform .12s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+.btn.small{padding:9px 16px;font-size:15px;box-shadow:none}
+.hero{padding:84px 0 64px;border-bottom:1px solid var(--line);background:radial-gradient(1200px 400px at 85% -10%,rgba(252,163,17,.14),transparent 60%)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);background:rgba(252,163,17,.16);padding:5px 10px;border-radius:999px}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.05;letter-spacing:-.03em;color:var(--ink);margin:18px 0 18px;max-width:14ch}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:60ch;margin:0 0 30px}
+.lede strong{color:var(--text)}
+.price-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px}
+.price{font-size:15px;color:var(--muted)}
+.price b{font-size:30px;color:var(--ink);letter-spacing:-.02em;margin-right:6px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding:0;list-style:none}
+.facts li{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:var(--muted)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--soft)}
+h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;line-height:1.15;color:var(--ink);margin:0 0 12px}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 34px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card h3{margin:0 0 6px;font-size:17px;color:var(--ink)}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card.lead{grid-column:1/-1;border-color:var(--ink);background:linear-gradient(180deg,#fff, #fffaf0)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
+ul.ticks{list-style:none;padding:0;margin:0}
+ul.ticks li{position:relative;padding-left:30px;margin:0 0 12px}
+ul.ticks li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%23fca311' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+ul.ticks.x li::before{background:#9aa1ab url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 5l6 6M11 5l-6 6' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 18px 22px;display:grid;grid-template-columns:8.5em 1fr;gap:4px 12px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+.timeline .t{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.timeline .d{color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15.5px;vertical-align:top}
+th{background:#f7f6f2;color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+.note{margin-top:20px;color:var(--muted);font-size:15.5px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--ink);font-weight:800;margin-bottom:10px}
+.steps b{display:block;color:var(--ink);margin-bottom:4px}
+.steps span{color:var(--muted);font-size:15px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:#eeece5;padding:1px 6px;border-radius:6px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;font-weight:600;color:var(--ink);padding:16px 28px 16px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--muted);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 16px;color:var(--muted)}
+.cta{text-align:center;padding:84px 0;background:var(--ink);color:#e8ecf4;border-bottom:0}
+.cta h2{color:#fff}
+.cta p{color:#c4cbd8;margin:0 auto 28px;max-width:52ch}
+.cta .btn{background:var(--accent);color:var(--ink);box-shadow:0 10px 30px rgba(252,163,17,.25)}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav a.hide-sm{display:none}}
+@media (max-width:620px){body{font-size:16px}.g2,.g3,.steps{grid-template-columns:1fr}.hero{padding:56px 0 48px}section{padding:56px 0}nav a{display:none}nav a.btn{display:inline-flex}td:first-child{white-space:normal}.timeline li{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Chief of Staff Starter Pack home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#14213d"/><path d="M18 33l9 9 19-20" stroke="#fca311" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Chief of Staff Starter Pack
+    </a>
+    <nav>
+      <a class="hide-sm" href="#bots">Bots</a>
+      <a class="hide-sm" href="#rhythm">Daily rhythm</a>
+      <a class="hide-sm" href="#guardrails">Guardrails</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="https://buy.stripe.com/eVq4gAgGd3a011e0dPebu00">Buy for $99</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">v1.0 &middot; 11 bots</span>
+    <h1>A Chief of Staff that drafts. You send.</h1>
+    <p class="lede"><strong>A Chief of Staff bot plus 10 helper bots that run your day, week, and month.</strong> They draft and brief. You decide and send. Works with the email, chat, calendar, and docs tools you already use, wherever your agent platform can connect to them.</p>
+    <div class="price-row">
+      <a class="btn" href="https://buy.stripe.com/eVq4gAgGd3a011e0dPebu00">Get the pack for $99 <span class="arrow" aria-hidden="true">&rarr;</span></a>
+      <div class="price"><b>$99</b>one-time. Set up in about a day.</div>
+    </div>
+    <ul class="facts">
+      <li>Draft-only by default</li>
+      <li>You host it</li>
+      <li>Private GitHub repo access</li>
+      <li>Updates while your access is active</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What it is</h2>
+    <p class="sub">Templates and docs you install on your own agent platform. The bots run on your own account and tools.</p>
+    <div class="grid g2">
+      <div class="card"><h3>1 Chief of Staff bot</h3><p>One prioritized voice for email, chat, docs, meetings, and priorities.</p></div>
+      <div class="card"><h3>10 bots that report to it</h3><p>Each with one job, each reporting to Chief of Staff instead of pinging you.</p></div>
+      <div class="card"><h3>Templates for your platform</h3><p>System prompts, routine schedules, guardrails, and a setup README.</p></div>
+      <div class="card"><h3>An install interview</h3><p>Asks what tools you already use, builds a plan for each bot, and walks you through connecting them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="bots">
+  <div class="wrap">
+    <h2>The 11 bots</h2>
+    <p class="sub">Chief of Staff runs the show. The other 10 do one job each and send what they find to it.</p>
+    <div class="grid g3">
+      <div class="card lead"><span class="tag">Manager</span><h3>Chief of Staff</h3><p>Runs your day, week, and month. Keeps a Priorities Page and an open-loops tracker, folds in what every other bot found, and tells you what to defer, decline, or delegate.</p></div>
+      <div class="card"><h3>Inbox Manager</h3><p>Sorts your email into reply needed, decision needed, FYI, and noise. Drafts replies in your voice.</p></div>
+      <div class="card"><h3>Chat Reply Drafter</h3><p>Finds team chat DMs and @-mentions waiting on you and saves a reply draft in each conversation for you to edit and send.</p></div>
+      <div class="card"><h3>Docs Mentions Watcher</h3><p>Catches doc comments, @mentions, new shares, and action items assigned to you. Suggests replies.</p></div>
+      <div class="card"><h3>Daily Briefing Writer</h3><p>A short morning news brief on your industry, company, and competitors, with a link for every story.</p></div>
+      <div class="card"><h3>Friday Wrap-up</h3><p>Drafts your weekly update for your manager or exec sponsor: a headline plus 3 to 6 bullets from real sources.</p></div>
+      <div class="card"><h3>1:1 Prep</h3><p>A brief of 12 lines or fewer before each 1:1 or small meeting: facts, open questions, next step.</p></div>
+      <div class="card"><h3>Bot Registry Keeper</h3><p>Keeps one list of every bot, what it owns, and where they overlap.</p></div>
+      <div class="card"><h3>Vendor Renewal Tracker</h3><p>Keeps a renewal register for your software stack and alerts at 30 days and 7 days before a deadline.</p></div>
+      <div class="card"><h3>Bot Health Monitor</h3><p>A daily ops log of which bots ran, went quiet, or hit errors, with a suggested fix for each.</p></div>
+      <div class="card"><h3>Knowledge Base Curator</h3><p>Builds a knowledge base of decisions, processes, and owners from your meeting notes and team chat, so the other bots work from the same facts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rhythm">
+  <div class="wrap">
+    <h2>The daily rhythm</h2>
+    <p class="sub">These are the defaults. You set them in <strong>your own timezone</strong> during setup.</p>
+    <div class="grid g2">
+      <div>
+        <h3 style="color:var(--ink);margin:0 0 16px">Every weekday</h3>
+        <ul class="timeline">
+          <li><span class="t">5:30am</span> <span class="d">Knowledge Base Curator refreshes the knowledge base</span></li>
+          <li><span class="t">6:30am</span> <span class="d">Daily Briefing Writer and Bot Health Monitor report in</span></li>
+          <li><span class="t">8am, 12pm, 4pm</span> <span class="d">Inbox Manager triages email</span></li>
+          <li><span class="t">8:30am</span> <span class="d">Chief of Staff weekday brief: 1 to 3 things that matter most today, your calendar with suggested focus blocks, and replies owed with drafts ready</span></li>
+          <li><span class="t">About 12:30pm</span> <span class="d">Midday check, only if something's at risk or urgent</span></li>
+          <li><span class="t">By 4pm</span> <span class="d">1:1 Prep for tomorrow morning's meetings, plus prep 1 to 2 hours before each meeting</span></li>
+          <li><span class="t">4:30pm</span> <span class="d">End of day: done, carried over, plan for tomorrow (skipped if nothing changed)</span></li>
+        </ul>
+        <p class="note">Also during working hours: Docs Mentions Watcher sweeps your docs about every 2 hours, Chat Reply Drafter leaves reply drafts, and Vendor Renewal Tracker checks deadlines each morning (quiet if nothing's due).</p>
+      </div>
+      <div>
+        <h3 style="color:var(--ink);margin:0 0 16px">Weekly and monthly</h3>
+        <ul class="timeline">
+          <li><span class="t">Monday</span> <span class="d">Weekly plan folded into the brief</span></li>
+          <li><span class="t">Friday 3:15pm</span> <span class="d">Friday Wrap-up drafts your weekly update</span></li>
+          <li><span class="t">Friday 3:30pm</span> <span class="d">Weekly review, including a check of about 5 bot drafts and how they landed</span></li>
+          <li><span class="t">1st business day</span> <span class="d">Monthly review and a Priorities Page refresh</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="stack">
+  <div class="wrap">
+    <h2>Works with your existing stack</h2>
+    <p class="sub">The bots need <strong>kinds of tools</strong>, and you pick the brand. During install, a short interview asks what you use for each one, one question at a time, and helps you connect it.</p>
+    <table>
+      <thead><tr><th>Category</th><th>Examples</th></tr></thead>
+      <tbody>
+        <tr><td>Email</td><td>Gmail, Outlook / Microsoft 365</td></tr>
+        <tr><td>Team chat</td><td>Slack, Microsoft Teams</td></tr>
+        <tr><td>Calendar</td><td>Google Calendar, Outlook Calendar</td></tr>
+        <tr><td>Files and docs</td><td>Google Drive / Docs, OneDrive / SharePoint, Notion, Confluence</td></tr>
+        <tr><td>Notes and knowledge base</td><td>Notion, Confluence, Obsidian</td></tr>
+        <tr><td>CRM (optional, read-only)</td><td>Salesforce, HubSpot, Pipedrive</td></tr>
+      </tbody>
+    </table>
+    <p class="note"><strong>"Works with" means your agent platform can connect to it,</strong> through a built-in connector or an MCP server (a standard way for AI agents to talk to apps). The pack doesn't include connectors.</p>
+    <p class="note"><strong>Missing a tool?</strong> Answer "I don't use this." Each bot then runs with less, falls back to a manual step, or gets skipped, and the plan tells you which before you build anything.</p>
+  </div>
+</section>
+
+<section id="guardrails">
+  <div class="wrap">
+    <h2>Draft-only by default</h2>
+    <p class="sub">The guardrails ship turned on.</p>
+    <div class="grid g2">
+      <ul class="ticks">
+        <li><strong>Bots never send, post, reply, forward, or delete as you.</strong> They draft. You review and send.</li>
+        <li><strong>Calendar is read-only.</strong> No bot accepts, declines, or moves a meeting.</li>
+        <li><strong>Bots contact only you and each other.</strong> No messages to coworkers, customers, or vendors.</li>
+        <li><strong>Only your own approval counts.</strong> One bot saying "they approved it" never counts as approval.</li>
+      </ul>
+      <ul class="ticks">
+        <li><strong>One voice:</strong> only Chief of Staff pings you on a schedule. The single exception is 1:1 Prep, which sends prep straight to you for a meeting less than 2 hours away.</li>
+        <li><strong>One narrow inbox exception:</strong> Inbox Manager may archive new spam and cold sales pitches, and lists everything it archived. You can turn this off.</li>
+        <li><strong>No credentials in chat.</strong> Logins and keys go in your platform's vault or secret store.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="grid g2">
+      <div>
+        <h2>Who it's for</h2>
+        <ul class="ticks">
+          <li>You spend your day in <strong>email, team chat, a calendar, and shared docs</strong>, whichever brands those are.</li>
+          <li>You want <strong>drafts and briefs</strong>, and you want to stay the one who hits send.</li>
+          <li>You're comfortable setting up bots, connectors, and routines on an agent platform yourself.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Probably not a fit if</h2>
+        <ul class="ticks x">
+          <li>You want someone to host and run the bots for you.</li>
+          <li>You want bots that send messages on your behalf without review.</li>
+          <li>Your agent platform can't connect to your email, chat, or calendar yet.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid g3">
+      <div class="card"><h3>Private repo access</h3><p>Read access to <code>PW-RevOps/chief-of-staff-starter</code>.</p></div>
+      <div class="card"><h3>11 bot templates</h3><p>Role, capabilities, routines, guardrails, and a system prompt with placeholders like <code>{{OWNER}}</code>, <code>{{EMAIL_TOOL}}</code>, and <code>{{TZ}}</code> (timezone).</p></div>
+      <div class="card"><h3>Install interview and capability map</h3><p>What each bot needs and what happens if you don't have it.</p></div>
+      <div class="card"><h3>Shared guardrails</h3><p>One rules block you paste into every bot.</p></div>
+      <div class="card"><h3>A README quickstart</h3><p>Setup you can finish in about a day.</p></div>
+      <div class="card"><h3>Changelog and updates</h3><p>Updates pushed to the repo while your access is active, each one logged in <code>CHANGELOG.md</code>, starting at v1.0.0.</p></div>
+      <div class="card"><h3>A plain-English license</h3><p>For 1 person or 1 company.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="access">
+  <div class="wrap">
+    <h2>How access works</h2>
+    <p class="sub"><strong>Read access</strong> means you can view and clone the repo. You can't push to it.</p>
+    <ol class="steps">
+      <li><b>Pay with Stripe</b><span>Checkout asks for your <strong>GitHub username</strong>. The invite goes to that account, so double-check the spelling.</span></li>
+      <li><b>Accept the invite</b><span>It lands in the email tied to your GitHub account. <strong>It expires after 7 days.</strong></span></li>
+      <li><b>Clone the repo</b><span>Then follow the README.</span></li>
+      <li><b>Pull updates</b><span>Whenever you want. Check <code>CHANGELOG.md</code> for what changed.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <div style="max-width:780px">
+      <details><summary>Is this a subscription?</summary><p>It's a <strong>one-time payment of $99</strong>.</p></details>
+      <details><summary>Do you host the bots?</summary><p>You run them on your own agent platform and accounts. The pack is the templates and docs.</p></details>
+      <details><summary>What platform does it run on?</summary><p>The templates were built on Grok Bot. They're plain-text prompts and docs, and the README lists what your platform needs.</p></details>
+      <details><summary>What do I need before I start?</summary><p>An agent platform account that runs multiple bots, plus whatever email, chat, calendar, and docs tools you already use. The README lists everything.</p></details>
+      <details><summary>I use Outlook and Teams. Does it work?</summary><p>It works if your agent platform can connect to them. The install interview asks, helps you connect, and tests each one with a read-only check. If a connection isn't available, the plan shows which bots run with less.</p></details>
+      <details><summary>Do I need a CRM?</summary><p>No. It's optional and read-only. Without one, 1:1 Prep and Friday Wrap-up skip account context.</p></details>
+      <details><summary>How long does setup take?</summary><p>About a day, following the README.</p></details>
+      <details><summary>Will the bots send anything as me?</summary><p>They draft, and you send. The one built-in action is Inbox Manager archiving new spam and cold sales pitches, which you can turn off.</p></details>
+      <details><summary>My invite expired. What now?</summary><p>GitHub invites expire after 7 days. Reply to your Stripe receipt email and we'll send a new one.</p></details>
+      <details><summary>Can I change the bots?</summary><p>Yes. Rename them, rewrite prompts, change times, drop bots you don't need. The license covers your own edits for your own use.</p></details>
+      <details><summary>Can I share it with my team?</summary><p>Yes, inside 1 company. Sharing outside that company, reselling, or posting it publicly isn't allowed. The full license comes with the pack.</p></details>
+      <details><summary>What about refunds?</summary><p>Questions? Reply to your Stripe receipt email. If you're refunded, your repo access is removed and you agree to delete your copies.</p></details>
+      <details><summary>How do updates work?</summary><p>Updates land in the private repo while your access is active. Every update is logged in <code>CHANGELOG.md</code>.</p></details>
+      <details><summary>Where do I get help?</summary><p>Questions? Reply to your Stripe receipt email.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Get the pack</h2>
+    <p><strong style="color:#fff">$99 one-time.</strong> 11 bots, daily routines, draft-only guardrails, updates while your access is active.</p>
+    <a class="btn" href="https://buy.stripe.com/eVq4gAgGd3a011e0dPebu00">Get the pack for $99 <span class="arrow" aria-hidden="true">&rarr;</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Chief of Staff Starter Pack v1.0</span>
+    <span>Questions? Reply to your Stripe receipt email.</span>
+  </div>
+</footer>
+
+</body>
+</html>
