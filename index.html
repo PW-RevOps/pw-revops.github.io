@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chief of Staff Starter Pack: 11 draft-only bots that run your day</title>
-<meta name="description" content="A Chief of Staff bot plus 10 helper bots that run your day, week, and month. They draft and brief. You decide and send. $99 one-time.">
+<title>Chief of Staff Starter Pack: 11 draft-only agentic employees that run your day</title>
+<meta name="description" content="A Chief of Staff plus 10 agentic employees that run your day, week, and month. They draft and brief. You decide and send. $99 one-time.">
 <meta property="og:title" content="Chief of Staff Starter Pack">
-<meta property="og:description" content="A Chief of Staff bot plus 10 helper bots. They draft and brief. You decide and send. $99 one-time.">
+<meta property="og:description" content="A Chief of Staff plus 10 agentic employees. They draft and brief. You decide and send. $99 one-time.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0a0b0f">
 <meta name="color-scheme" content="dark">
@@ -133,8 +133,30 @@ details p strong{color:var(--text)}
 .cta p strong{color:#fff}
 footer{padding:28px 0;color:var(--dim);font-size:13px;font-family:var(--mono)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media (max-width:960px){.card.lead,.span2{grid-column:1/-1}.hero .wrap{grid-template-columns:1fr;gap:40px}.g3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav a.hide-sm{display:none}}
-@media (max-width:620px){body{font-size:16px}.g2,.g3,.steps{grid-template-columns:1fr}.hero{padding:52px 0 52px}section{padding:60px 0}nav a{display:none}nav a.btn{display:inline-flex;margin-left:0}.brand span{font-size:14px;white-space:nowrap}.brand svg{width:22px;height:22px}.btn.small{padding:7px 12px;font-size:13px}header.top .wrap{gap:10px}td:first-child{white-space:normal}.timeline li{grid-template-columns:1fr}.term{font-size:12px}.term pre{padding:14px}th,td{padding:12px 14px}}
+/* team flow */
+.hero .wrap>div{min-width:0}
+.flow-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(180deg,rgba(34,211,238,.07),rgba(34,211,238,.01)),var(--panel);border:1px solid rgba(34,211,238,.35);border-radius:var(--radius);padding:16px 20px;box-shadow:0 0 40px -20px rgba(34,211,238,.5)}
+.flow-top .id{font-family:var(--mono);font-size:12px;color:var(--dim);white-space:nowrap}
+.flow-top p{margin:0;color:var(--muted);font-size:15.5px;flex:1 1 320px}
+.flow-top p strong{color:var(--text)}
+.flow-rail{display:grid;grid-template-columns:repeat(5,1fr);gap:0 26px;height:22px}
+.flow-rail span{position:relative}
+.flow-rail span:nth-child(n+2):nth-child(-n+4)::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px dashed rgba(34,211,238,.55)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0 26px;counter-reset:f}
+.flow>li{counter-increment:f;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
+.flow>li:not(:last-child)::after{content:"\2192";position:absolute;right:-26px;top:50%;width:26px;margin-top:-12px;text-align:center;font-family:var(--mono);font-size:18px;color:var(--accent)}
+.flow>li::before{content:"0" counter(f);display:block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--accent);margin-bottom:8px}
+.flow h3{margin:0 0 6px;font-size:16px}
+.flow p{margin:0 0 10px;color:var(--muted);font-size:14.5px;line-height:1.5}
+.flow ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.flow ul li{font-family:var(--mono);font-size:12px;color:var(--text);background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:6px;padding:4px 8px}
+.flow>li.you{border-color:rgba(52,211,153,.4);background:linear-gradient(180deg,rgba(52,211,153,.07),rgba(52,211,153,.01)),var(--panel)}
+.flow>li.you::before{color:var(--ok)}
+.flow-base{margin-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px dashed var(--line2);border-radius:var(--radius);padding:14px 18px;color:var(--muted);font-size:15px}
+.flow-base .id{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.flow-base strong{color:var(--text)}
+@media (max-width:960px){.card.lead,.span2{grid-column:1/-1}.flow{grid-template-columns:repeat(2,1fr);gap:30px 26px;margin-top:14px}.flow>li.you{grid-column:1/-1}.flow>li:nth-child(2n)::after{display:none}.flow-rail{display:none}.hero .wrap{grid-template-columns:1fr;gap:40px}.g3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav a.hide-sm{display:none}}
+@media (max-width:620px){body{font-size:16px}.g2,.g3,.steps{grid-template-columns:1fr}.flow{grid-template-columns:1fr;gap:30px;margin-top:14px}.flow>li:not(:last-child)::after{content:"\2193";display:block;right:auto;left:0;top:auto;bottom:-30px;margin-top:0;width:100%;height:30px;line-height:30px}.flow-top{padding:14px}.hero{padding:52px 0 52px}section{padding:60px 0}nav a{display:none}nav a.btn{display:inline-flex;margin-left:0}.brand span{font-size:14px;white-space:nowrap}.brand svg{width:22px;height:22px}.btn.small{padding:7px 12px;font-size:13px}header.top .wrap{gap:10px}td:first-child{white-space:normal}.timeline li{grid-template-columns:1fr}.term{font-size:12px}.term pre{padding:14px}th,td{padding:12px 14px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,.btn:hover .arrow{transform:none}}
 </style>
 </head>
@@ -147,7 +169,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <span>Chief of Staff Starter Pack</span>
     </a>
     <nav>
-      <a class="hide-sm" href="#bots">Bots</a>
+      <a class="hide-sm" href="#bots">Team</a>
       <a class="hide-sm" href="#rhythm">Daily rhythm</a>
       <a class="hide-sm" href="#guardrails">Guardrails</a>
       <a href="#faq">FAQ</a>
@@ -161,9 +183,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="hero">
   <div class="wrap">
     <div>
-    <span class="eyebrow"><span class="dot"></span>v1.0 &middot; 11 bots &middot; draft-only</span>
-    <h1>A Chief of Staff that drafts. <span class="hl">You send.</span></h1>
-    <p class="lede"><strong>A Chief of Staff bot plus 10 helper bots that run your day, week, and month.</strong> They draft and brief. You decide and send. Works with the email, chat, calendar, and docs tools you already use, wherever your agent platform can connect to them.</p>
+    <span class="eyebrow"><span class="dot"></span>v1.0 &middot; 11 agentic employees</span>
+    <h1>Agentic employees that draft. <span class="hl">You send.</span></h1>
+    <p class="lede"><strong>A Chief of Staff plus 10 agentic employees that run your day, week, and month.</strong> They draft and brief. You decide and send. Works with the email, chat, calendar, and docs tools you already use, wherever your agent platform can connect to them.</p>
     <div class="price-row">
       <a class="btn" href="https://buy.stripe.com/eVq4gAgGd3a011e0dPebu00">Get the pack for $99 <span class="arrow" aria-hidden="true">&rarr;</span></a>
       <div class="price"><b>$99</b>one-time. Set up in about a day.</div>
@@ -176,10 +198,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     </ul>
       </div>
     <div>
-      <div class="term" role="img" aria-label="Illustrative example of the 11 bots in the pack, listed in a terminal window">
+      <div class="term" role="img" aria-label="Illustrative example of the 11 agentic employees in the pack, listed in a terminal window">
         <div class="term-bar"><i></i><i></i><i></i><span>chief-of-staff-starter</span><em>example</em></div>
-<pre><span class="p">$</span> <span class="k">cat bots.yaml</span>
-<span class="c"># the team that ships in v1.0 (illustrative)</span>
+<pre><span class="p">$</span> <span class="k">cat team.yaml</span>
+<span class="c"># your agentic employees in v1.0 (illustrative)</span>
 <span class="m">manager:</span>
   <span class="sd mgr"></span><span class="k">chief-of-staff</span>         <span class="c">brief 08:30</span>
 <span class="m">reports:</span>
@@ -204,10 +226,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <span class="kicker">overview</span>
     <h2>What it is</h2>
-    <p class="sub">Templates and docs you install on your own agent platform. The bots run on your own account and tools.</p>
+    <p class="sub">Templates and docs you install on your own agent platform. Your agentic employees run on your own account and tools.</p>
     <div class="grid g2">
       <div class="card"><h3>1 Chief of Staff bot</h3><p>One prioritized voice for email, chat, docs, meetings, and priorities.</p></div>
-      <div class="card"><h3>10 bots that report to it</h3><p>Each with one job, each reporting to Chief of Staff instead of pinging you.</p></div>
+      <div class="card"><h3>10 agentic employees that report to it</h3><p>Each with one job, each reporting to Chief of Staff instead of pinging you.</p></div>
       <div class="card"><h3>Templates for your platform</h3><p>System prompts, routine schedules, guardrails, and a setup README.</p></div>
       <div class="card"><h3>An install interview</h3><p>Asks what tools you already use, builds a plan for each bot, and walks you through connecting them.</p></div>
     </div>
@@ -217,8 +239,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section class="alt" id="bots">
   <div class="wrap">
     <span class="kicker">the team</span>
-    <h2>The 11 bots</h2>
-    <p class="sub">Chief of Staff runs the show. The other 10 do one job each and send what they find to it.</p>
+    <h2>Meet your 11 agentic employees</h2>
+    <p class="sub">Think of it as a small team you never have to manage. Chief of Staff runs the show. The other 10 each own one job and send what they find to it.</p>
     <div class="grid g3">
       <div class="card lead"><span class="id"><span class="sd mgr"></span>chief-of-staff</span><h3>Chief of Staff <span class="tag">manager</span></h3><p>Runs your day, week, and month. Keeps a Priorities Page and an open-loops tracker, folds in what every other bot found, and tells you what to defer, decline, or delegate.</p></div>
       <div class="card"><span class="id"><span class="sd"></span>inbox-manager</span><h3>Inbox Manager</h3><p>Sorts your email into reply needed, decision needed, FYI, and noise. Drafts replies in your voice.</p></div>
@@ -231,6 +253,48 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <div class="card"><span class="id"><span class="sd"></span>vendor-renewal-tracker</span><h3>Vendor Renewal Tracker</h3><p>Keeps a renewal register for your software stack and alerts at 30 days and 7 days before a deadline.</p></div>
       <div class="card"><span class="id"><span class="sd"></span>bot-health-monitor</span><h3>Bot Health Monitor</h3><p>A daily ops log of which bots ran, went quiet, or hit errors, with a suggested fix for each.</p></div>
       <div class="card"><span class="id"><span class="sd"></span>knowledge-base-curator</span><h3>Knowledge Base Curator</h3><p>Builds a knowledge base of decisions, processes, and owners from your meeting notes and team chat, so the other bots work from the same facts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="workflow">
+  <div class="wrap">
+    <span class="kicker">workflow</span>
+    <h2>How the team works together</h2>
+    <p class="sub">Each agentic employee has one job and hands its work to the next. <strong>Chief of Staff</strong> pulls it all together, and you make the final call.</p>
+    <div class="flow-top">
+      <span class="id"><span class="sd mgr"></span>chief-of-staff &middot; manager</span>
+      <p><strong>Keeps the whole team pointed at your priorities.</strong> Folds in what every other agentic employee found and tells you what to defer, decline, or delegate.</p>
+    </div>
+    <div class="flow-rail" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <ol class="flow">
+      <li>
+        <h3>Your world</h3>
+        <p>Email, team chat, calendar, and docs in the tools you already use.</p>
+      </li>
+      <li>
+        <h3>Intake</h3>
+        <p>Sort what's waiting on you and draft replies.</p>
+        <ul><li>Inbox Manager</li><li>Chat Reply Drafter</li><li>Docs Mentions Watcher</li></ul>
+      </li>
+      <li>
+        <h3>Context</h3>
+        <p>Keep facts, news, and deadlines current.</p>
+        <ul><li>Knowledge Base Curator</li><li>Daily Briefing Writer</li><li>Vendor Renewal Tracker</li></ul>
+      </li>
+      <li>
+        <h3>Prep and updates</h3>
+        <p>Turn it into briefs and weekly updates.</p>
+        <ul><li>1:1 Prep</li><li>Friday Wrap-up</li></ul>
+      </li>
+      <li class="you">
+        <h3>You decide</h3>
+        <p>Drafts and briefs reach you through Chief of Staff. You review and send.</p>
+      </li>
+    </ol>
+    <div class="flow-base">
+      <span class="id">behind the scenes</span>
+      <span><strong>Bot Registry Keeper</strong> and <strong>Bot Health Monitor</strong> keep a list of the team and a daily log of who ran, went quiet, or hit errors.</span>
     </div>
   </div>
 </section>
@@ -259,7 +323,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <ul class="timeline">
           <li><span class="t">Monday</span> <span class="d">Weekly plan folded into the brief</span></li>
           <li><span class="t">Friday 3:15pm</span> <span class="d">Friday Wrap-up drafts your weekly update</span></li>
-          <li><span class="t">Friday 3:30pm</span> <span class="d">Weekly review, including a check of about 5 bot drafts and how they landed</span></li>
+          <li><span class="t">Friday 3:30pm</span> <span class="d">Weekly review, including a check of about 5 drafts from the team and how they landed</span></li>
           <li><span class="t">1st business day</span> <span class="d">Monthly review and a Priorities Page refresh</span></li>
         </ul>
       </div>
@@ -271,7 +335,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <span class="kicker">integrations</span>
     <h2>Works with your existing stack</h2>
-    <p class="sub">The bots need <strong>kinds of tools</strong>, and you pick the brand. During install, a short interview asks what you use for each one, one question at a time, and helps you connect it.</p>
+    <p class="sub">Your agentic employees need <strong>kinds of tools</strong>, and you pick the brand. During install, a short interview asks what you use for each one, one question at a time, and helps you connect it.</p>
     <table>
       <thead><tr><th>Category</th><th>Examples</th></tr></thead>
       <tbody>
@@ -284,7 +348,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       </tbody>
     </table>
     <p class="note"><strong>"Works with" means your agent platform can connect to it,</strong> through a built-in connector or an MCP server (a standard way for AI agents to talk to apps). The pack doesn't include connectors.</p>
-    <p class="note"><strong>Missing a tool?</strong> Answer "I don't use this." Each bot then runs with less, falls back to a manual step, or gets skipped, and the plan tells you which before you build anything.</p>
+    <p class="note"><strong>Missing a tool?</strong> Answer "I don't use this." Each agentic employee then runs with less, falls back to a manual step, or gets skipped, and the plan tells you which before you build anything.</p>
   </div>
 </section>
 
@@ -295,10 +359,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <p class="sub">The guardrails ship turned on.</p>
     <div class="grid g2">
       <ul class="ticks">
-        <li><strong>Bots never send, post, reply, forward, or delete as you.</strong> They draft. You review and send.</li>
-        <li><strong>Calendar is read-only.</strong> No bot accepts, declines, or moves a meeting.</li>
-        <li><strong>Bots contact only you and each other.</strong> No messages to coworkers, customers, or vendors.</li>
-        <li><strong>Only your own approval counts.</strong> One bot saying "they approved it" never counts as approval.</li>
+        <li><strong>Agentic employees never send, post, reply, forward, or delete as you.</strong> They draft. You review and send.</li>
+        <li><strong>Calendar is read-only.</strong> No agentic employee accepts, declines, or moves a meeting.</li>
+        <li><strong>Agentic employees contact only you and each other.</strong> No messages to coworkers, customers, or vendors.</li>
+        <li><strong>Only your own approval counts.</strong> One agentic employee saying "they approved it" never counts as approval.</li>
       </ul>
       <ul class="ticks">
         <li><strong>One voice:</strong> only Chief of Staff pings you on a schedule. The single exception is 1:1 Prep, which sends prep straight to you for a meeting less than 2 hours away.</li>
@@ -318,15 +382,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <ul class="ticks">
           <li>You spend your day in <strong>email, team chat, a calendar, and shared docs</strong>, whichever brands those are.</li>
           <li>You want <strong>drafts and briefs</strong>, and you want to stay the one who hits send.</li>
-          <li>You're comfortable setting up bots, connectors, and routines on an agent platform yourself.</li>
+          <li>You're comfortable setting up agentic employees, connectors, and routines on an agent platform yourself.</li>
         </ul>
       </div>
       <div>
         <span class="kicker">not a fit</span>
         <h2>Probably not a fit if</h2>
         <ul class="ticks x">
-          <li>You want someone to host and run the bots for you.</li>
-          <li>You want bots that send messages on your behalf without review.</li>
+          <li>You want someone to host and run the agentic employees for you.</li>
+          <li>You want agentic employees that send messages on your behalf without review.</li>
           <li>Your agent platform can't connect to your email, chat, or calendar yet.</li>
         </ul>
       </div>
@@ -340,9 +404,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>What you get</h2>
     <div class="grid g3">
       <div class="card"><h3>Private repo access</h3><p>Read access to <code>PW-RevOps/chief-of-staff-starter</code>.</p></div>
-      <div class="card"><h3>11 bot templates</h3><p>Role, capabilities, routines, guardrails, and a system prompt with placeholders like <code>{{OWNER}}</code>, <code>{{EMAIL_TOOL}}</code>, and <code>{{TZ}}</code> (timezone).</p></div>
-      <div class="card"><h3>Install interview and capability map</h3><p>What each bot needs and what happens if you don't have it.</p></div>
-      <div class="card"><h3>Shared guardrails</h3><p>One rules block you paste into every bot.</p></div>
+      <div class="card"><h3>11 agentic employee templates</h3><p>Role, capabilities, routines, guardrails, and a system prompt with placeholders like <code>{{OWNER}}</code>, <code>{{EMAIL_TOOL}}</code>, and <code>{{TZ}}</code> (timezone).</p></div>
+      <div class="card"><h3>Install interview and capability map</h3><p>What each agentic employee needs and what happens if you don't have it.</p></div>
+      <div class="card"><h3>Shared guardrails</h3><p>One rules block you paste into every agentic employee.</p></div>
       <div class="card"><h3>A README quickstart</h3><p>Setup you can finish in about a day.</p></div>
       <div class="card"><h3>Changelog and updates</h3><p>Updates pushed to the repo while your access is active, each one logged in <code>CHANGELOG.md</code>, starting at v1.0.0.</p></div>
       <div class="card span2"><h3>A plain-English license</h3><p>For 1 person or 1 company.</p></div>
@@ -370,15 +434,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>FAQ</h2>
     <div class="faq">
       <details><summary>Is this a subscription?</summary><p>It's a <strong>one-time payment of $99</strong>.</p></details>
-      <details><summary>Do you host the bots?</summary><p>You run them on your own agent platform and accounts. The pack is the templates and docs.</p></details>
+      <details><summary>Do you host the agentic employees?</summary><p>You run them on your own agent platform and accounts. The pack is the templates and docs.</p></details>
       <details><summary>What platform does it run on?</summary><p>The templates were built on Grok Bot. They're plain-text prompts and docs, and the README lists what your platform needs.</p></details>
-      <details><summary>What do I need before I start?</summary><p>An agent platform account that runs multiple bots, plus whatever email, chat, calendar, and docs tools you already use. The README lists everything.</p></details>
+      <details><summary>What do I need before I start?</summary><p>An agent platform account that runs multiple bots or agents, plus whatever email, chat, calendar, and docs tools you already use. The README lists everything.</p></details>
       <details><summary>I use Outlook and Teams. Does it work?</summary><p>It works if your agent platform can connect to them. The install interview asks, helps you connect, and tests each one with a read-only check. If a connection isn't available, the plan shows which bots run with less.</p></details>
       <details><summary>Do I need a CRM?</summary><p>No. It's optional and read-only. Without one, 1:1 Prep and Friday Wrap-up skip account context.</p></details>
       <details><summary>How long does setup take?</summary><p>About a day, following the README.</p></details>
-      <details><summary>Will the bots send anything as me?</summary><p>They draft, and you send. The one built-in action is Inbox Manager archiving new spam and cold sales pitches, which you can turn off.</p></details>
+      <details><summary>Will they send anything as me?</summary><p>They draft, and you send. The one built-in action is Inbox Manager archiving new spam and cold sales pitches, which you can turn off.</p></details>
       <details><summary>My invite expired. What now?</summary><p>GitHub invites expire after 7 days. Reply to your Stripe receipt email and we'll send a new one.</p></details>
-      <details><summary>Can I change the bots?</summary><p>Yes. Rename them, rewrite prompts, change times, drop bots you don't need. The license covers your own edits for your own use.</p></details>
+      <details><summary>Can I change the team?</summary><p>Yes. Rename your agentic employees, rewrite prompts, change times, drop any you don't need. The license covers your own edits for your own use.</p></details>
       <details><summary>Can I share it with my team?</summary><p>Yes, inside 1 company. Sharing outside that company, reselling, or posting it publicly isn't allowed. The full license comes with the pack.</p></details>
       <details><summary>What about refunds?</summary><p>Questions? Reply to your Stripe receipt email. If you're refunded, your repo access is removed and you agree to delete your copies.</p></details>
       <details><summary>How do updates work?</summary><p>Updates land in the private repo while your access is active. Every update is logged in <code>CHANGELOG.md</code>.</p></details>
@@ -391,7 +455,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <span class="kicker">$99 one-time</span>
     <h2>Get the pack</h2>
-    <p><strong>$99 one-time.</strong> 11 bots, daily routines, draft-only guardrails, updates while your access is active.</p>
+    <p><strong>$99 one-time.</strong> 11 agentic employees, daily routines, draft-only guardrails, updates while your access is active.</p>
     <a class="btn" href="https://buy.stripe.com/eVq4gAgGd3a011e0dPebu00">Get the pack for $99 <span class="arrow" aria-hidden="true">&rarr;</span></a>
   </div>
 </section>
