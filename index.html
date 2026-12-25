@@ -169,7 +169,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .smp summary .w{grid-column:2;color:var(--muted);font-weight:400;font-size:15.5px}
 .smp summary .chips{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-family:var(--mono);font-size:11.5px;font-weight:400;color:var(--muted);background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:6px;padding:2px 8px}
-.chip.extra{color:#fbbf24;border-color:rgba(251,191,36,.35);background:rgba(251,191,36,.06)}
 .smp .look{margin:0 0 14px;font-size:15px;color:var(--muted)}
 .out{background:#0c0e14;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 22px;font-size:15px;color:var(--muted);overflow-wrap:anywhere}
 .out p{margin:0 0 12px}
@@ -177,20 +176,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .out ul,.out ol{margin:0 0 12px;padding-left:22px}
 .out li{margin:4px 0}
 .out li>ul{margin:4px 0}
-.out h4{color:#fff;font-size:15.5px;margin:22px 0 8px}
-.out h5{color:var(--text);font-size:14.5px;margin:18px 0 6px}
 .out blockquote{margin:0 0 12px;padding:10px 14px;border-left:2px solid rgba(34,211,238,.45);background:rgba(255,255,255,.025);border-radius:0 8px 8px 0}
-.out pre{margin:0 0 14px;padding:0 0 12px;border-bottom:1px dashed var(--line2);font-family:var(--mono);font-size:12.5px;line-height:1.6;color:var(--dim);white-space:pre-wrap}
-.out .tw{overflow-x:auto;margin:0 0 12px}
-.out table{font-size:14px;overflow-wrap:normal}
-.out table.wide{min-width:760px}
-.out th,.out td{padding:9px 12px}
-.out th,.out table:not(.wide) td:not(:first-child){white-space:nowrap}
-.out td:first-child{font-family:inherit;font-size:inherit;color:var(--text);white-space:normal}
-.out>:last-child,.out blockquote>:last-child,.out .tw:last-child{margin-bottom:0}
+.out hr{border:0;border-top:1px dashed var(--line2);margin:16px 0}
+.out>:last-child,.out blockquote>:last-child{margin-bottom:0}
 @media (max-width:960px){.card.lead,.span2{grid-column:1/-1}.flow{grid-template-columns:repeat(2,1fr);gap:30px 26px;margin-top:14px}.flow>li.you{grid-column:1/-1}.flow>li:nth-child(2n)::after{display:none}.flow-rail{display:none}.hero .wrap{grid-template-columns:1fr;gap:40px}.g3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}nav a.hide-sm{display:none}}
 @media (max-width:620px){body{font-size:16px}.g2,.g3,.steps{grid-template-columns:1fr}.flow{grid-template-columns:1fr;gap:30px;margin-top:14px}.flow>li:not(:last-child)::after{content:"\2193";display:block;right:auto;left:0;top:auto;bottom:-30px;margin-top:0;width:100%;height:30px;line-height:30px}.flow-top{padding:14px}.hero{padding:52px 0 52px}section{padding:60px 0}nav a{display:none}nav a.btn{display:inline-flex;margin-left:0}.brand span{font-size:14px;white-space:nowrap}.brand svg{width:22px;height:22px}.btn.small{padding:7px 12px;font-size:13px}header.top .wrap{gap:10px}td:first-child{white-space:normal}.timeline li{grid-template-columns:1fr}.term{font-size:12px}.term pre{padding:14px}th,td{padding:12px 14px}}
-@media (max-width:620px){.smp{padding:0 16px}.smp summary{grid-template-columns:1fr}.smp summary .w,.smp summary .chips{grid-column:1}.out{padding:14px;font-size:14.5px}.out th,.out td{padding:8px 10px}}
+@media (max-width:620px){.smp{padding:0 16px}.smp summary{grid-template-columns:1fr}.smp summary .w,.smp summary .chips{grid-column:1}.out{padding:14px;font-size:14.5px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover,.btn:hover .arrow{transform:none}}
 </style>
 </head>
@@ -339,403 +330,134 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <span class="kicker">sample day</span>
     <h2>A full day of output</h2>
-    <p class="sub">One invented Friday at <strong>ExampleCo, a fictional company</strong>. Jordan runs RevOps there. These are 5 things the team wrote that day, in the order they ran.</p>
+    <p class="sub">One invented Friday at <strong>ExampleCo, a fictional company</strong>. Jordan runs RevOps there. These are 4 things the team wrote that day, in the order they ran.</p>
     <div class="day">
       <details class="smp">
-        <summary><span class="t">2:00am</span><h3>SFDC Hygiene Helper</h3><span class="w">Nightly Salesforce scan and fix list. Filed with its manager bot.</span><span class="chips"><span class="chip">Sample output for a fictional company</span><span class="chip extra">Not in the Starter Pack</span></span></summary>
-        <p class="look">Every fix is a proposal. Nothing was changed in Salesforce. This bot is from the larger RevOps version of the team.</p>
-        <div class="out">
-<pre class="pk">---
-from: sfdc-hygiene-helper
-to: salesforce-admin-lead
-routine: nightly-hygiene-scan
-priority: normal
-created_at: 2027-01-15T02:00:00-08:00
-needs_owner_decision: true
-approval_ids: []
----
-</pre>
-<p><strong>Bottom line:</strong> Red flags went from 2 to 4 since Thursday, both new ones on the Brightwend Foods add-on (blank Amount and ACV), and 2 past-due opps at Stages 3 and 4 remain.</p>
-<p><strong>Pipeline flags</strong> (Salesforce, Fri Jan 15 2:00am, vs Thu Jan 14 scan)</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Measure</th>
-<th>Thu</th>
-<th>Fri</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Open opps</td>
-<td>9</td>
-<td>10</td>
-</tr>
-<tr>
-<td>Red flags (opps)</td>
-<td>2 (2)</td>
-<td>4 (3)</td>
-</tr>
-<tr>
-<td>Yellow flags (opps)</td>
-<td>7 (6)</td>
-<td>7 (6)</td>
-</tr>
-<tr>
-<td>Opps with any flag</td>
-<td>6</td>
-<td>7</td>
-</tr>
-<tr>
-<td>Red-flagged opps at Stages 3 to 5</td>
-<td>2</td>
-<td>2</td>
-</tr>
-</tbody>
-</table></div>
-<ul>
-<li><strong>Red, past close date:</strong> Vantrel Health (Theo, Stage 3, $480,000, Jan 8) and Kelvane Freight (Theo, Stage 4, $420,000, Jan 13). Jordan's Q1 goal is no red flags at Stages 3 to 5 by Fri Feb 26 (priorities file, confirmed Jan 4).</li>
-<li><strong>Red, new:</strong> Brightwend Foods add-on (Cole, Stage 2), created Thu 3:40pm, blank Amount and ACV. The live flag scan already alerted you Thu 4:10pm.</li>
-<li><strong>Past-due share:</strong> ($480,000 + $420,000) / $4,200,000 = 21.4%, same as Thursday. The total is open pipeline closing in Q1 with an Amount.</li>
-<li><strong>Fiscal-year-end close dates:</strong> 0 open opps.</li>
-</ul>
-<p><strong>Process breaks since Thursday</strong></p>
-<ul>
-<li>Brightwend Foods add-on has no Primary Campaign Source and no contact role.</li>
-<li>0 stage skips, 0 converted leads without an opp, 0 form-fill tasks closed without a follow-up.</li>
-</ul>
-<p><strong>Record hygiene</strong> (Salesforce, Thu to Fri)</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Check</th>
-<th>Thu</th>
-<th>Fri</th>
-<th>Change</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Duplicate lead pairs (same email)</td>
-<td>14</td>
-<td>16</td>
-<td>+2</td>
-</tr>
-<tr>
-<td>Accounts owned by a deactivated user</td>
-<td>3</td>
-<td>3</td>
-<td>0</td>
-</tr>
-<tr>
-<td>Contacts with a bounced email</td>
-<td>31</td>
-<td>27</td>
-<td>-4</td>
-</tr>
-<tr>
-<td>Leads with country &quot;USA&quot; (standard is &quot;United States&quot;)</td>
-<td>46</td>
-<td>46</td>
-<td>0</td>
-</tr>
-</tbody>
-</table></div>
-<ul>
-<li>All other record hygiene checks: 0 on both days.</li>
-<li>The merge approval filed Thursday covers the 14 pairs found through then. The count is now 16, so the added pairs need their own yes from Jordan.</li>
-<li>All fixes below are proposals. Nothing was changed in Salesforce.</li>
-</ul>
-<p>Links: fix list Google Sheet (rows below).</p>
-<h4>Fix list</h4>
-<div class="tw"><table class="wide">
-<thead>
-<tr>
-<th>Priority</th>
-<th>Record</th>
-<th>Owner</th>
-<th>Issue</th>
-<th>Proposed fix</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>Vantrel Health (Expansion, Stage 3, $480,000)</td>
-<td>Theo</td>
-<td>Red: close date Jan 8 is past. Yellow: Next Step is the placeholder &quot;Follow up&quot;; Next Step Date Jan 6 is overdue</td>
-<td>Theo sets a current close date, a specific Next Step and a new Next Step Date</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Kelvane Freight (New Business, Stage 4, $420,000)</td>
-<td>Theo</td>
-<td>Red: close date Jan 13 is past. Yellow: Next Step Date Jan 12 is overdue</td>
-<td>Theo sets a current close date, confirms the Next Step and sets a new date</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Brightwend Foods add-on (Expansion, Stage 2)</td>
-<td>Cole</td>
-<td>Red: blank Amount, blank ACV. Process: no Primary Campaign Source, no contact role</td>
-<td>Cole adds Amount, ACV and a contact role; add the Primary Campaign Source (Attribution and Source Steward recommends the campaign)</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Dunmere Schools (New Business, Stage 3, $380,000)</td>
-<td>Riya</td>
-<td>Yellow: blank Identified Pain</td>
-<td>Riya fills in Identified Pain</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Tindlow Energy (Upgrade, Stage 3, $150,000)</td>
-<td>Theo</td>
-<td>Yellow: blank Next Step</td>
-<td>Theo adds a Next Step and Next Step Date</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Pellory Insurance (New Business, Stage 2, $560,000)</td>
-<td>Cole</td>
-<td>Yellow: blank Champion</td>
-<td>Cole fills in Champion</td>
-</tr>
-<tr>
-<td>7</td>
-<td>Mossgate Retail (New Business, Stage 2, $350,000)</td>
-<td>Cole</td>
-<td>Yellow: blank Champion</td>
-<td>Cole fills in Champion</td>
-</tr>
-<tr>
-<td>8</td>
-<td>Duplicate lead pairs (summary: 16 pairs)</td>
-<td></td>
-<td>Same email on two leads</td>
-<td>Merge after Jordan's yes on the specific batch; confirm the count before and verify after</td>
-</tr>
-<tr>
-<td>9</td>
-<td>Accounts owned by a deactivated user (summary: 3 accounts)</td>
-<td></td>
-<td>Owner is deactivated</td>
-<td>Reassign to active owners, after Jordan's yes on the batch</td>
-</tr>
-<tr>
-<td>10</td>
-<td>Contacts with a bounced email (summary: 27 contacts)</td>
-<td></td>
-<td>Bounced email</td>
-<td>Correct the address where a verified one exists, otherwise mark it invalid, after Jordan's yes on the batch</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Leads with country &quot;USA&quot; (summary: 46 leads)</td>
-<td></td>
-<td>Nonstandard country value</td>
-<td>Update to &quot;United States&quot;, after Jordan's yes on the batch</td>
-</tr>
-</tbody>
-</table></div>
-        </div>
-      </details>
-      <details class="smp">
         <summary><span class="t">8:00am</span><h3>Inbox Manager</h3><span class="w">9 new emails sorted, 5 reply drafts saved. Filed with Chief of Staff.</span><span class="chips"><span class="chip">Sample output for a fictional company</span></span></summary>
-        <p class="look">This one can&#x27;t see the CRM. Its draft to the COO leaves the coverage number as a [gap] for Jordan to fill.</p>
+        <p class="look">It only reads email. Where a reply needs Jordan&#x27;s decision or a number from another tool, the draft leaves a [bracket] for Jordan to fill.</p>
         <div class="out">
-<pre class="pk">---
-from: inbox-manager
-to: chief-of-staff
-routine: inbox-triage
-priority: urgent
-created_at: 2027-01-15T08:00:00-08:00
-needs_owner_decision: true
-approval_ids: []
----
-</pre>
-<p><strong>Bottom line:</strong> 2 decisions are due today, Dana's territory move before 9:30am and the Tapewell renewal by end of day, and 5 reply drafts are saved in Gmail for Jordan to review.</p>
-<h4>Needs a decision</h4>
+<p><strong>URGENT: inbox triage, Fri Jan 15, 8:00am PT</strong></p>
+<p>2 items are due today: Dana's territory answer (before the 9:30) and the Tapewell notice (end of day). 9 new emails since Thursday 4pm. 5 drafts are saved in Gmail, none sent.</p>
+<p><strong>Needs Jordan's decision</strong></p>
 <ul>
-<li><strong>Dana, territory move, before 9:30am today.</strong> Yes or no on moving 14 Mid-Market accounts from Theo to Cole. She says Cole has room. (Gmail, Thu Jan 14, 8:30pm). Draft 1.</li>
-<li><strong>Tapewell renewal, by end of day today.</strong> It auto-renews Sun Feb 14 for 12 months, 25 seats at $720 = $18,000. Changes or cancellation need written notice. 9 of 25 seats were active in the last 90 days (Tapewell renewal notice, Thu Jan 14, and usage email, Mon Jan 4). Draft 2.
+<li><strong>Dana Demo, &quot;Territory move&quot; (Thu 8:30pm). Due today before 9:30am.</strong> Yes or no on moving 14 Mid-Market accounts from Theo to Cole. She says Cole has room.</li>
+<li><strong>Tapewell renewals, plan renews Feb 14 (Thu 5:10pm). Due today, end of day.</strong> Keep 25 seats, cut or cancel. $18,000 for 12 months (25 seats x $720). Tapewell's Jan 4 usage email showed 9 of 25 seats active in the last 90 days, so 16 were not (16 x $720 = $11,520). Changes or cancellation need written notice.</li>
+</ul>
+<p><strong>Needs Jordan's reply</strong></p>
 <ul>
-<li>Keep 25: $18,000.</li>
-<li>Cut to 9: 9 x $720 = $6,480, saves $11,520. Assumes the per-seat price holds.</li>
-<li>Cancel: saves $18,000.</li>
-<li>For scale, the Q1 goal is to cut GTM tool spend by $25,000 a year (priorities file, confirmed Mon Jan 4).</li>
+<li><strong>Luis Mockwell, &quot;Board deck: confirm Q1 target&quot; (Thu 6:03pm). Due Tue Jan 19.</strong> He has $1.5M in bookings for Q1 and wants it confirmed or corrected.</li>
+<li><strong>Priya Sample, &quot;Q1 coverage for Tuesday&quot; (Thu 4:42pm). Due before exec staff, Tue Jan 19.</strong> One paragraph on Q1 coverage and the deals behind it.</li>
+<li><strong>Nia Stub, &quot;Comp letters for the 3 new SDRs&quot; (Fri 7:41am). Drafts due Wed Jan 20.</strong> HR needs them signed by Fri Jan 22.</li>
 </ul>
-</li>
-</ul>
-<h4>Needs a reply</h4>
+<p><strong>FYI</strong></p>
 <ul>
-<li><strong>Priya, Q1 coverage and the deals behind it, before exec staff Tue Jan 19, 10:00am.</strong> One paragraph is fine (Gmail, Thu Jan 14, 4:42pm; open loops). Draft 3 has gaps for the pipeline figure and deals, which aren't in my inbox or memory read.</li>
-<li><strong>Luis, confirm the $1,500,000 Q1 bookings target for the board deck, by Tue Jan 19</strong> (Gmail, Thu Jan 14, 6:03pm). It matches the priorities file. Draft 4.</li>
-<li><strong>Nia, comp plan letters for the 3 new SDRs.</strong> She wants drafts by Wed Jan 20. HR needs them signed by Fri Jan 22 (Gmail, Fri Jan 15, 7:41am). Draft 5.</li>
+<li><strong>Salesforce flow error (Thu 7:04pm):</strong> Lead Round Robin Assignment had 1 failed interview at 7:02pm, &quot;No active user in queue Mid-Market West.&quot; Worth a check today, since a lead may be unassigned.</li>
 </ul>
-<h4>For Salesforce Admin Lead (please route)</h4>
+<p><strong>Noise or automated</strong></p>
 <ul>
-<li><strong>Lead Round Robin Assignment flow failed for 1 lead</strong> at 7:02pm Thu Jan 14: &quot;No active user in queue Mid-Market West.&quot; (Salesforce automated email, 7:04pm). I haven't checked whether the lead has been reassigned or whether the queue is fixed.</li>
+<li>Google Calendar: Riya Tester accepted the Q1 forecast call.</li>
+<li>The Ops Ledger newsletter, &quot;7 forecasting mistakes&quot;. Left in the inbox.</li>
 </ul>
-<h4>FYI and noise</h4>
+<p><strong>Archived (1)</strong></p>
 <ul>
-<li>Riya accepted the Q1 forecast call (Google Calendar email, Fri Jan 15, 7:20am).</li>
-<li>The Ops Ledger newsletter, &quot;This week: 7 forecasting mistakes&quot; (Fri Jan 15, 6:45am). Left in the inbox.</li>
+<li>Marcus at Funnelbright, &quot;Jordan, 3x your pipeline in 30 days?&quot; (Fri 6:12am). Cold sales pitch, no prior contact.</li>
 </ul>
-<h4>Archived (1)</h4>
-<ul>
-<li>Marcus at Funnelbright, &quot;Jordan, 3x your pipeline in 30 days?&quot; (Fri Jan 15, 6:12am). Cold sales pitch, no prior contact.</li>
-</ul>
-<h4>Reply drafts (saved in Gmail, none sent)</h4>
-<p>Fill the bracketed gaps before sending.</p>
-<h5>Draft 1: to Dana Demo</h5>
-<p>Subject: Re: Territory move</p>
+<hr>
+<p><strong>Drafts (fill the [brackets] before sending)</strong></p>
+<p><strong>1. To Dana Demo, re: Territory move</strong></p>
 <blockquote>
 <p>Dana,</p>
-<p>[Yes, let's move / No, let's not move] the 14 Mid-Market accounts from Theo to Cole. [The reason, with the book size numbers and their source.]</p>
-<p>Next step: [who does what] by [date].</p>
+<p>[Yes / No] on moving the 14 Mid-Market accounts from Theo to Cole. [One-line reason]</p>
+<p>[Next step and date]</p>
 </blockquote>
-<h5>Draft 2: to Tapewell renewals</h5>
-<p>Subject: Re: Your Tapewell plan renews Feb 14</p>
+<p><strong>2. To Tapewell renewals, re: Your Tapewell plan renews Feb 14</strong></p>
 <blockquote>
 <p>Hi,</p>
-<p>This is written notice about our renewal on Feb 14. [Choose one:]</p>
-<ul>
-<li>[Please renew at [number] seats instead of 25.]</li>
-<li>[Please cancel the renewal.]</li>
-<li>[Please renew at 25 seats.]</li>
-</ul>
-<p>Please confirm in writing today, Jan 15, that you've received this and what the renewal total will be.</p>
+<p>This is written notice ahead of the Jan 15 deadline. For the renewal on Feb 14: [keep all 25 seats / reduce to __ seats / cancel the plan].</p>
+<p>Please confirm in writing today that you've received this and applied it.</p>
+<p>Jordan</p>
 </blockquote>
-<h5>Draft 3: to Priya Sample</h5>
-<p>Subject: Re: Q1 coverage for Tuesday</p>
-<blockquote>
-<p>Priya,</p>
-<p>Q1 coverage is [x]. Here's the math: [open Q1 pipeline] / $1,500,000 target = [x] (Salesforce, [date]). The deals behind it: [deals with amount, stage and close date]. [Anything at risk.] I'll update you by [date] if it moves.</p>
-</blockquote>
-<h5>Draft 4: to Luis Mockwell</h5>
-<p>Subject: Re: Board deck: confirm Q1 target</p>
+<p><strong>3. To Luis Mockwell, re: Board deck: confirm Q1 target</strong></p>
 <blockquote>
 <p>Luis,</p>
-<p>Confirmed: $1,500,000 is the Q1 bookings target (priorities file, Jan 4). You can keep it in the board deck as written.</p>
+<p>[Confirmed: $1.5M in bookings is the Q1 target / Correction: the Q1 target is $__]. Source: [document and date].</p>
 </blockquote>
-<h5>Draft 5: to Nia Stub</h5>
-<p>Subject: Re: Comp letters for the 3 new SDRs</p>
+<p><strong>4. To Priya Sample, re: Q1 coverage for Tuesday</strong></p>
+<blockquote>
+<p>Priya,</p>
+<p>Short version: Q1 coverage is [__x] (pipeline $[__] / target $[__], source and date: [__]). The deals behind it are [deals with amount, stage and close date]. Open question: [biggest risk, or delete].</p>
+<p>[Next step and date]</p>
+</blockquote>
+<p><strong>5. To Nia Stub, re: Comp letters for the 3 new SDRs</strong></p>
 <blockquote>
 <p>Nia,</p>
-<p>[Yes, you'll have drafts of the 3 letters by Wed Jan 20. / I can't make Wed Jan 20. You'll have them by [date].] HR needs them signed by Fri Jan 22.</p>
+<p>[Yes, I'll send the 3 draft letters by Wednesday, Jan 20 / I can't make Wednesday, you'll have them by __]. HR's signature date is Friday, Jan 22.</p>
 </blockquote>
-<p>Links: memory/inbox/chief-of-staff/2027-01-15/0800-inbox-manager-inbox-triage.md</p>
         </div>
       </details>
       <details class="smp">
-        <summary><span class="t">8:00am</span><h3>1:1 Prep</h3><span class="w">5 bullets for a 9:30 meeting. Sent straight to Jordan.</span><span class="chips"><span class="chip">Sample output for a fictional company</span></span></summary>
-        <p class="look">The one exception to the one-voice rule. The meeting is 90 minutes away, so the prep goes straight to Jordan.</p>
+        <summary><span class="t">8:00am</span><h3>1:1 Prep</h3><span class="w">7 bullets for a 9:30 meeting. Sent straight to Jordan.</span><span class="chips"><span class="chip">Sample output for a fictional company</span></span></summary>
+        <p class="look">The one exception to the one-voice rule. The meeting is 90 minutes away, so the prep goes straight to Jordan. The pipeline numbers come from a read-only CRM connection, which is optional.</p>
         <div class="out">
-<p>Delivered to #org-brief, with a packet to Chief of Staff at memory/inbox/chief-of-staff/2027-01-15/0800-one-on-one-prep-just-in-time-prep.md</p>
 <ul>
-<li><strong>1:1 with Dana Demo, today 9:30 to 10:00am PT. She needs your yes or no on moving 14 Mid-Market accounts from Theo to Cole before it starts.</strong></li>
-<li>You told her &quot;Answer by Friday&quot; (Slack DM, Tue Jan 12). She followed up Thu Jan 14 at 8:30pm: &quot;Cole has room.&quot; (Gmail)</li>
-<li>Books today: Theo 61, Cole 38. After the move: Theo 47 (61 - 14), Cole 52 (38 + 14). Open opps: Theo $1,390,000, Cole $910,000 (Salesforce, Fri Jan 15).</li>
-<li>On Fri Jan 8 she asked for past-due close dates to be cleaned up before each Friday forecast call (Notion). $900,000 is still past due across 2 of Theo's opps ($480,000 + $420,000), 21.4% of $4,200,000 open Q1 pipeline (Salesforce, Fri Jan 15).</li>
-<li>Open question: do any of the 14 accounts have open opps, and if so, who keeps them after a move?</li>
+<li><strong>1:1 with Dana Demo, today 9:30 to 10:00am PT.</strong> She needs your yes or no on moving 14 Mid-Market accounts from Theo to Cole.</li>
+<li>Fact: The move takes Theo from 61 accounts to 47 and Cole from 38 to 52. You told her on Tue Jan 12 you'd answer by Friday, and she wrote &quot;Cole has room&quot; (email, Thu Jan 14).</li>
+<li>Fact: $900,000 of open pipeline is past due, all Theo's: Vantrel Health $480,000 (Jan 8) and Kelvane Freight $420,000 (Jan 13) (Salesforce, Jan 15). On Jan 8 she asked for past-due dates to be cleaned up before each Friday forecast call.</li>
+<li>Fact: The lead routing fix went live Wed Jan 13, but 1 lead failed on Thu Jan 14 at 7:02pm with &quot;No active user in queue Mid-Market West&quot; (Salesforce flow error email). Not diagnosed yet.</li>
+<li>Open question: Do any of the 14 accounts have open opps or deals in progress with Theo?</li>
+<li>Open question: Can Theo's 2 past-due deals get new close dates before the 11:00am forecast call?</li>
+<li>Next step: Decide on the 14 accounts before 9:30 and give Dana the answer in the 1:1.</li>
 </ul>
         </div>
       </details>
       <details class="smp" open>
         <summary><span class="t">8:30am</span><h3>Chief of Staff</h3><span class="w">The weekday brief. The one message Jordan reads.</span><span class="chips"><span class="chip">Sample output for a fictional company</span></span></summary>
-        <p class="look">Built from the 3 above. The coverage math the Inbox Manager couldn&#x27;t do is in here.</p>
+        <p class="look">Built from the 2 above plus its own read of chat, calendar, docs and notes. It can&#x27;t see the CRM, so the past-due deals are credited to 1:1 Prep.</p>
         <div class="out">
-<p>Morning, Jordan. <strong>Dana needs your yes or no before 9:30, and Tapewell needs written notice today.</strong></p>
-<p><strong>Top 3 today</strong></p>
+<p><strong>Two things can't slip today: your answer to Dana before 9:30, and the Tapewell notice by end of day.</strong></p>
+<p><strong>Top 3</strong></p>
 <ol>
-<li><strong>Territory move (before 9:30).</strong> You told Dana you'd answer by today. Moving the 14 accounts takes Theo from 61 to 47 and Cole from 38 to 52. Open question: do any of the 14 have open opps, and who keeps them? Draft 1 is in Gmail, and 1:1 Prep's notes are in this channel.</li>
-<li><strong>Tapewell (end of day, but send by 2:00 ahead of the dentist).</strong> 9 of 25 seats were active in the last 90 days (Tapewell, Jan 4). Your Q1 goal is $25,000 in yearly tool savings. Draft 2 is in Gmail.
-<ul>
-<li>Keep 25: $18,000 (25 x $720)</li>
-<li>Cut to 9: $6,480, saves $11,520 (assumes the seat price holds)</li>
-<li>Cancel: saves $18,000</li>
-</ul>
-</li>
-<li><strong>Past-due close dates (before the 11:00 forecast call).</strong> Dana asked for these to be cleaned up before each Friday call. Both are Theo's: Vantrel Health ($480,000, Jan 8) and Kelvane Freight ($420,000, Jan 13). Together that's $900,000 of $4,200,000, or 21.4%. Ask him for current dates.</li>
+<li><strong>Yes or no to Dana on the 14 accounts (before 9:30).</strong> You told her Tue you'd answer by Friday, and she wrote last night that Cole has room. The move takes Theo from 61 to 47 and Cole from 38 to 52. Check first whether any of the 14 have open opps with Theo.</li>
+<li><strong>Decide Tapewell and send written notice (I'd send before your 2:00).</strong> It's this week's last open outcome. Renewal is 25 seats x $720 = $18,000, with 9 seats active in the last 90 days (Tapewell, Jan 4). Cutting to 9 would save $11,520 toward your $25,000 tool-spend goal.</li>
+<li><strong>Clean up past-due close dates (before the 11:00 forecast call).</strong> Dana asked for this before each Friday call. $900,000 is past due, all Theo's: Vantrel $480,000 (Jan 8) and Kelvane $420,000 (Jan 13) (Salesforce via 1:1 Prep, today).</li>
 </ol>
+<p><strong>Also check today:</strong> the lead routing flow failed for 1 lead last night at 7:02pm (&quot;No active user in queue Mid-Market West&quot;). It's not diagnosed, and that lead may be unassigned.</p>
 <p><strong>Calendar and focus blocks</strong></p>
 <ul>
-<li>Now to 9:30: <strong>focus</strong>, Dana decision</li>
+<li><strong>Now to 9:30:</strong> focus, Dana decision</li>
 <li>9:30 to 10:00: 1:1 with Dana</li>
-<li>10:00 to 11:00: <strong>focus</strong>, close dates and forecast prep</li>
-<li>11:00 to 11:45: Q1 forecast call (yours; Riya accepted)</li>
-<li>11:45 to 1:00: <strong>focus</strong>, Tapewell numbers and Luis's confirmation</li>
+<li><strong>10:00 to 11:00:</strong> focus, close dates and the routing error</li>
+<li>11:00 to 11:45: Q1 forecast call (yours to run)</li>
+<li><strong>11:45 to 1:00:</strong> focus, Tapewell decision and Priya's paragraph</li>
 <li>1:00 to 1:30: Tapewell check-in with Luis</li>
-<li>1:30 to 2:00: <strong>focus</strong>, send the Tapewell notice</li>
+<li><strong>1:30 to 2:00:</strong> send the Tapewell notice</li>
 <li>2:00 to 3:00: dentist</li>
-<li>3:00 on: Priya's paragraph. Weekly review comes about 3:30.</li>
+<li>3:30: weekly review and Friday Wrap-up draft from me</li>
 </ul>
-<p><strong>Replies owed</strong> (drafts in Gmail, none sent)</p>
+<p>All of today's work meetings support your priorities.</p>
+<p><strong>Replies and decisions owed</strong> (Inbox Manager saved 5 drafts in Gmail, none sent; fill the brackets)</p>
 <ul>
-<li><strong>Luis, by Tue Jan 19:</strong> confirm $1,500,000 for the board deck. Draft 4 is ready and matches the priorities file.</li>
-<li><strong>Priya, before Tue 10:00am:</strong> coverage and the deals behind it. $4,200,000 / $1,500,000 = 2.8x, same as you told her Wednesday. Draft 3 still needs the deal list (Salesforce Admin Lead's area).</li>
-<li><strong>Nia, by Wed Jan 20:</strong> comp letter drafts for the 3 new SDRs (signed by Jan 22). Draft 5 covers the reply; the letters are still to do.</li>
+<li><strong>Dana, territory:</strong> today, before 9:30</li>
+<li><strong>Tapewell, notice:</strong> today, end of day</li>
+<li><strong>Luis, Q1 target:</strong> Tue Jan 19. The Q1 plan doc says $1,500,000 (new business, expansion and upgrade ACV), so you can confirm.</li>
+<li><strong>Priya, coverage and the deals behind it:</strong> before Tue 10:00. You told her 2.8x on Wed. Recheck it and add the deals from Salesforce.</li>
+<li><strong>Nia, comp letter drafts:</strong> Wed Jan 20 (signatures due Fri Jan 22)</li>
 </ul>
-<p><strong>Salesforce</strong></p>
-<ul>
-<li><strong>Approval waiting:</strong> merge 14 duplicate lead pairs (filed Thursday). The count is now 16, so the 2 new pairs need a separate yes.</li>
-<li><strong>Routing:</strong> the Lead Round Robin flow failed for 1 lead at 7:02pm Thursday (&quot;No active user in queue Mid-Market West&quot;), after Wednesday's fix. Not diagnosed yet. This one is for Salesforce Admin Lead and touches your no-waiting-on-routing goal.</li>
-<li><strong>Flags:</strong> red went from 2 to 4. The 2 new ones are blank Amount and ACV (annual contract value) on Cole's Brightwend Foods add-on, created Thursday.</li>
-</ul>
-<p><strong>Coming up</strong></p>
-<ul>
-<li>Mon Jan 18: weekly scorecard to Dana, and the new Stage 3 rule (budget confirmed in writing) takes effect</li>
-<li>Wed Jan 20: your stage definitions doc</li>
-</ul>
-<p>Bots: all scheduled runs in the last 24 hours completed (1 started late). No news cleared the bar today.</p>
+<p><strong>Also due Wed Jan 20:</strong> the stage definitions doc. The new Stage 3 rule (budget confirmed in writing) applies from Monday.</p>
         </div>
       </details>
       <details class="smp">
         <summary><span class="t">3:15pm</span><h3>Friday Wrap-up</h3><span class="w">Draft of the weekly update to the COO. Jordan reviews and sends it.</span><span class="chips"><span class="chip">Sample output for a fictional company</span></span></summary>
         <p class="look">By 3:15pm Jordan had made both decisions from the morning brief, and the draft picks them up.</p>
         <div class="out">
-<pre class="pk">---
-from: friday-wrap-up
-to: chief-of-staff
-routine: weekly-revops-wrap-up-draft
-priority: normal
-created_at: 2027-01-15T15:15:00-08:00
-needs_owner_decision: true
-approval_ids: []
----
-</pre>
-<p><strong>Bottom line:</strong> The weekly wrap-up to Priya is drafted below for Jordan to review and send; nothing has been sent or posted.</p>
-<p><strong>Draft (Slack, to Priya Sample)</strong></p>
-<blockquote>
-<p>Short version: the lead routing fix is live and Tapewell is going from 25 seats to 10, with $900,000 of Q1 pipeline past its close date.</p>
-<p><strong>Shipped</strong></p>
+<p>Weekly wrap-up draft for Jordan to review, written to Priya. Not sent.</p>
+<hr>
+<p><strong>Week of Jan 11: routing fix is live and the Tapewell cut saves $10,800 a year. $900,000 of pipeline is past its close date.</strong></p>
 <ul>
-<li>Lead routing fix went live Wed 1/13 and 9 leads were reassigned. On Mon 1/11, Dana got the first weekly scorecard and the 3 new SDRs started getting a daily top 10 from Signal Desk.</li>
-</ul>
-<p><strong>Decided</strong></p>
-<ul>
-<li>Stage 3 will require budget confirmed in writing, starting Mon 1/18. Also on 1/18, 14 Mid-Market accounts move from Theo to Cole (Theo 61 to 47, Cole 38 to 52).</li>
-<li>Tapewell drops to 10 seats at the 2/14 renewal, notice sent today. Here's the math: 25 x $720 = $18,000, 10 x $720 = $7,200, so we save $10,800 a year toward the $25,000 tool spend goal.</li>
-</ul>
-<p><strong>At risk</strong></p>
-<ul>
-<li>Q1 closed-won is $180,000 of $1,500,000 (12%). Open pipeline is $4.2M, 2.8x the full target, and $900,000 of it (21.4%) is past due (Salesforce, 1/15).</li>
-<li>The lead round robin flow failed for 1 lead Thu 1/14 at 7:02pm, after the fix. Open question: the cause isn't diagnosed yet.</li>
-</ul>
-<p><strong>Next week</strong></p>
-<ul>
-<li>You'll get Q1 coverage and the deals behind it before exec staff Tue 1/19 at 10:00am. Updated stage definitions are due Wed 1/20.</li>
-</ul>
-</blockquote>
-<p><strong>Sources</strong></p>
-<ul>
-<li>Routing fix, scorecard, Signal Desk, stage rule: Slack and Notion notes, 1/11 to 1/14.</li>
-<li>Account move: Jordan's Slack DM to Dana, 1/15 10:05am.</li>
-<li>Tapewell: meeting with Luis 1/15 1:00pm and Jordan's email to Tapewell 1/15 1:42pm; renewal price from Gmail, 1/14.</li>
-<li>Bookings and pipeline: Salesforce, 1/15 2:00am. Coverage math: $4,200,000 / $1,500,000 = 2.8x. 1 open opp has a blank Amount and isn't in the total.</li>
-<li>Flow failure: Salesforce automated email, 1/14.</li>
-<li>Exec staff request: Priya's email, 1/14 4:42pm. Stage doc date: shared memory open loops.</li>
+<li><strong>Shipped:</strong> Lead routing fix (Wed Jan 13, 9 leads reassigned). First weekly scorecard to Dana and a daily top 10 account list for the 3 new SDRs (both Mon Jan 11).</li>
+<li><strong>Decided:</strong> Tapewell goes from 25 to 10 seats at the Feb 14 renewal ($18,000 to $7,200 a year, notice sent Jan 15). 14 Mid-Market accounts move from Theo to Cole on Jan 18. Stage 3 will require budget confirmed in writing, also from Jan 18. Q1 target confirmed at $1,500,000 for the board deck.</li>
+<li><strong>At risk:</strong> $900,000 of open pipeline (21.4%) has a close date of Jan 14 or earlier. Closed-won is $180,000, 12% of target (both Salesforce, Jan 15). Routing also failed for 1 lead on Thu Jan 14, not diagnosed yet.</li>
+<li><strong>Next week:</strong> I'll send you Q1 coverage and the deals behind it before exec staff (Tue Jan 19, 10:00am). Updated stage definitions doc by Wed Jan 20.</li>
 </ul>
         </div>
       </details>
@@ -743,10 +465,11 @@ approval_ids: []
     <div class="panel made">
       <h3>How these were made</h3>
       <ul class="ticks">
-        <li><strong>Everything is invented.</strong> The people, companies, emails, deals and numbers come from a made-up fact sheet that stands in for the inbox, calendar, chat and CRM.</li>
-        <li><strong>The wording is unedited.</strong> Each sample is what the prompt wrote when it ran once against that fact sheet, in a test session with no live tools connected.</li>
-        <li><strong>The prompts come from a larger RevOps version of this team.</strong> It adds Salesforce bots the Starter Pack doesn't include. The 2:00am scan is one of them. Where the 8:30am brief names Salesforce flags, approvals or specific opps, it's working from that scan.</li>
-        <li><strong>One note:</strong> yours will read differently. Your agentic employees read your tools and draft in your voice, and real data is messier than a fact sheet.</li>
+        <li><strong>Everything is invented.</strong> The people, companies, emails, deals and numbers come from a made-up fact sheet that stands in for the inbox, calendar, chat, docs, notes and CRM.</li>
+        <li><strong>These are the Starter Pack's own prompts.</strong> Each template was filled in for Jordan's stack: Gmail, Slack, Google Calendar, Google Drive, Notion and Salesforce (read-only).</li>
+        <li><strong>The wording is unedited.</strong> Each sample is what the prompt wrote in 1 run against that fact sheet, in a test session with no live tools connected.</li>
+        <li><strong>The CRM connection is optional.</strong> Without one, the pipeline numbers drop out of the 1:1 prep, the brief and the wrap-up.</li>
+        <li><strong>One note:</strong> yours will read differently. Your agentic employees read your tools and draft from the voice profile you write, and real data is messier than a fact sheet.</li>
       </ul>
     </div>
   </div>
